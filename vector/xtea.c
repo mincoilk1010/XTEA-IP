@@ -31,7 +31,7 @@ static void dec(uint32_t v[2], const uint32_t k[4]) {
   v[0] = v0; v[1] = v1;
 }
 
-// xorshift32 voi seed co dinh -> ket qua tai lap duoc
+//random number generator
 static uint32_t rng_state = 0x12345678u;
 static uint32_t rnd32(void) {
   rng_state ^= rng_state << 13;
@@ -48,8 +48,7 @@ static void emit(FILE *f, const uint32_t k[4], const uint32_t pt[2]) {
   uint32_t ct0 = b[0], ct1 = b[1];
   dec(b, k);
   if (b[0] != pt[0] || b[1] != pt[1]) { errors++; fprintf(stderr, "Round-trip FAIL\n"); }
-  fprintf(f, "%08x%08x%08x%08x %08x%08x %08x%08x\n",
-          k[0], k[1], k[2], k[3], pt[0], pt[1], ct0, ct1);
+  fprintf(f, "%08x%08x%08x%08x %08x%08x %08x%08x\n", k[0], k[1], k[2], k[3], pt[0], pt[1], ct0, ct1);
 }
 
 int main(int argc, char **argv) {
@@ -72,7 +71,7 @@ int main(int argc, char **argv) {
   emit(f, k_ones, p_ones);
   emit(f, k_ref,  p_zero);
 
-  // Vector ngau nhien (seed co dinh)
+  //sinh ngau nhien
   for (int i = 0; i < n_rand; i++) {
     uint32_t k[4]  = { rnd32(), rnd32(), rnd32(), rnd32() };
     uint32_t pt[2] = { rnd32(), rnd32() };
