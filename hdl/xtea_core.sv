@@ -77,7 +77,12 @@ module xtea_core (
     logic init_state;
     logic update_v0;
     logic update_v1;
-    logic update_sum;
+    logic [5:0] update_sum;
+
+    logic mode_reg;
+    logic [5:0] round_reg;
+
+    logic [31:0] keyw [0:3];
 
     always @ (posedge clk or negedge arstn)
     begin: reg_update
@@ -89,6 +94,8 @@ module xtea_core (
           sum_current       <= 32'h0;
           round_ctr_current <= NUM_ROUNDS;
           current_state <= IDLE;
+          mode_reg <= 1'b0;
+          round_reg <= 6'd0;
         end
       else
         begin
@@ -109,14 +116,17 @@ module xtea_core (
 
           if (state_we)
             current_state <= next_state;
+
+          if(current_state == IDLE && i_next) begin
+            mode_reg <= i_mode;
+            round_reg <= i_rounds;
+          end
         end
     end // reg_update
 
 
   //main caculations
   always_comb begin : xtea_core_dp
-
-      logic [31:0] keyw [0:3];
 
       //for F(z)
       logic [31 : 0] v0_0; // = v0_0_0 ^ v_0_0_1 (v0 = y)
@@ -153,10 +163,10 @@ module xtea_core (
           v0_we   = 1'h1;
           v1_we   = 1'h1;
           sum_we  = 1'h1;
-          if (i_mode)
+          if (mode_reg)
             sum_next = 32'h0;
           else
-            sum_next = DELTA * i_rounds;
+            sum_next = DELTA * round_reg;
             //sum_new = DELTA * {(rounds == 6'h0), rounds};
         end
 
@@ -170,7 +180,7 @@ module xtea_core (
       if(update_v0)
         begin
           v0_we = 1'h1;
-          if (i_mode)
+          if (mode_reg)
             v0_next = v0_current + v0_delta;
           else
             v0_next = v0_current - v0_delta;
@@ -186,7 +196,7 @@ module xtea_core (
       if(update_v1)
         begin
           v1_we = 1'h1;
-          if (i_mode)
+          if (mode_reg)
             v1_next = v1_current + v1_delta;
           else
             v1_next = v1_current - v1_delta;
@@ -195,7 +205,7 @@ module xtea_core (
       if(update_sum)
         begin
           sum_we  = 1'h1;
-          if (i_mode)
+          if (mode_reg)
             sum_next = sum_current + DELTA;
           else
             sum_next = sum_current - DELTA;
@@ -222,12 +232,12 @@ module xtea_core (
   //fsm
   always @*
     begin : xtea_core_ctrl
-      init_state    = 1'h0;
-      update_v0     = 1'h0;
-      update_v1     = 1'h0;
-      update_sum    = 1'h0;
-      ready_next     = 1'h0;
-      ready_we      = 1'h0;
+      init_state = 1'h0;
+      update_v0 = 1'h0;
+      update_v1 = 1'h0;
+      update_sum = 1'h0;
+      ready_next = 1'h0;
+      ready_we = 1'h0;
       round_ctr_rst = 1'h0;
       round_ctr_inc = 1'h0;
       next_state = IDLE;
@@ -247,7 +257,7 @@ module xtea_core (
 
         INIT:
           begin
-            round_ctr_rst = 1'h1;
+            round_ctr_rst = 1'b1;
             init_state = 1'h1;
             next_state = ROUNDS0;
             state_we  = 1'h1;
@@ -257,7 +267,7 @@ module xtea_core (
           begin
             update_sum         = 1'h1;
 
-            if (i_mode)
+            if (mode_reg)
               update_v0        = 1'h1;
             else
               update_v1        = 1'h1;
@@ -268,12 +278,12 @@ module xtea_core (
 
         ROUNDS1:
           begin
-            if (i_mode)
+            if (mode_reg)
               update_v1 = 1'h1;
             else
               update_v0 = 1'h1;
 
-            if (round_ctr_current == (i_rounds - 6'h1))
+            if (round_ctr_current == (round_reg - 6'h1))
               begin
                 ready_next     = 1'h1;
                 ready_we      = 1'h1;
