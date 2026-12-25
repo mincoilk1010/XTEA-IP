@@ -1,0 +1,20 @@
+Time resolution is 1 ps
+XilinxAXIVIP: Found at Path: tb_xtea_vip.DUT.verify_xtea_ip_i.axi_vip_0.inst
+[TB] 0 ns: master agent da khoi dong
+[TB] 295 ns: reset xong, bat dau kiem tra thanh ghi
+[TB] 595 ns: kiem tra thanh ghi xong, loi = 0
+[TB] 510035 ns: da chay 200 vector
+[TB] 1022035 ns: da chay 400 vector
+[TB] 1534035 ns: da chay 600 vector
+[TB] 2046035 ns: da chay 800 vector
+[TB] 2558035 ns: da chay 1000 vector
+------------------------------------------------------
+Loi phan hoi bus   : 0
+Kiem tra thanh ghi : 0 loi
+So vector doc duoc : 1006
+Ma hoa  : pass 1006, fail 0
+Giai ma : pass 1006, fail 0
+KET QUA: TEST PASSED
+------------------------------------------------------
+Executing Axi4 End Of Simulation checks
+$finish called at time : 2575955 ns : File "/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_ip_verify/xtea_ip_verify.srcs/sim_1/new/tb_xtea_vip.sv" Line 218

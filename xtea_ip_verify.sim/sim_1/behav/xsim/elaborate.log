@@ -1,0 +1,30 @@
+Vivado Simulator v2026.1
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: /run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/unwrapped/lnx64.o/xelab --incr --debug typical --relax --mt 8 -L xil_defaultlib -L axi_infrastructure_v1_1_0 -L axi_vip_v1_1_23 -L uvm -L xilinx_vip -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_xtea_vip_behav xil_defaultlib.tb_xtea_vip xil_defaultlib.glbl -log elaborate.log 
+INFO: [XSIM 43-3493] Using 8 slave threads.
+WARNING: [XSIM 43-3431] One or more environment variables have been detected which affect the operation of the C compiler. These are typically not set in standard installations and are not tested by AMD, however they may be appropriate for your system, so the flow will attempt to continue.  If errors occur, try running xelab with the "-mt off -v 1" switches to see more information from the C compiler. The following environment variables have been detected:
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package xil_defaultlib.verify_xtea_ip_axi_vip_0_0_pkg
+Compiling package xilinx_vip.axi_vip_pkg
+Compiling package xilinx_vip.xil_common_vip_pkg
+Compiling package std.std
+Compiling module xilinx_vip.axi_vip_axi4pc(WDATA_WIDTH=32,RD...
+Compiling module xilinx_vip.cb
+Compiling module xilinx_vip.axi_vip_if(C_AXI_PROTOCOL=2,C_AX...
+Compiling module axi_vip_v1_1_23.axi_vip_v1_1_23_top(C_AXI_PROTOC...
+Compiling module xil_defaultlib.verify_xtea_ip_axi_vip_0_0
+Compiling module xil_defaultlib.xtea_core
+Compiling module xil_defaultlib.xtea_ip_slave_lite_v1_0_S00_AXI_...
+Compiling module xil_defaultlib.xtea_ip
+Compiling module xil_defaultlib.verify_xtea_ip_xtea_ip_0_0
+Compiling module xil_defaultlib.verify_xtea_ip
+Compiling module xil_defaultlib.verify_xtea_ip_wrapper
+Compiling module xil_defaultlib.tb_xtea_vip
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_xtea_vip_behav

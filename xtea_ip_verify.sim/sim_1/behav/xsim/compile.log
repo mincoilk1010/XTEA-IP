@@ -1,0 +1,19 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_ip_verify/xtea_ip_verify.ip_user_files/bd/verify_xtea_ip/ipshared/d7fb/hdl/xtea_ip_slave_lite_v1_0_S00_AXI.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module xtea_ip_slave_lite_v1_0_S00_AXI
+INFO: [VRFC 10-2263] Analyzing Verilog file "/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_ip_verify/xtea_ip_verify.ip_user_files/bd/verify_xtea_ip/ipshared/d7fb/hdl/xtea_ip.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module xtea_ip
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_ip_verify/xtea_ip_verify.ip_user_files/bd/verify_xtea_ip/ipshared/d7fb/bcaa/xtea_core.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module xtea_core
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_ip_verify/xtea_ip_verify.ip_user_files/bd/verify_xtea_ip/ip/verify_xtea_ip_xtea_ip_0_0/sim/verify_xtea_ip_xtea_ip_0_0.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module verify_xtea_ip_xtea_ip_0_0
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_ip_verify/xtea_ip_verify.ip_user_files/bd/verify_xtea_ip/ip/verify_xtea_ip_axi_vip_0_0/sim/verify_xtea_ip_axi_vip_0_0_pkg.sv" into library xil_defaultlib
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_ip_verify/xtea_ip_verify.ip_user_files/bd/verify_xtea_ip/ip/verify_xtea_ip_axi_vip_0_0/sim/verify_xtea_ip_axi_vip_0_0.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module verify_xtea_ip_axi_vip_0_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_ip_verify/xtea_ip_verify.ip_user_files/bd/verify_xtea_ip/sim/verify_xtea_ip.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module verify_xtea_ip
+INFO: [VRFC 10-2263] Analyzing Verilog file "/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_ip_verify/xtea_ip_verify.gen/sources_1/bd/verify_xtea_ip/hdl/verify_xtea_ip_wrapper.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module verify_xtea_ip_wrapper
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_ip_verify/xtea_ip_verify.srcs/sim_1/new/tb_xtea_vip.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_xtea_vip
+INFO: [VRFC 10-2263] Analyzing Verilog file "/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_ip_verify/xtea_ip_verify.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl

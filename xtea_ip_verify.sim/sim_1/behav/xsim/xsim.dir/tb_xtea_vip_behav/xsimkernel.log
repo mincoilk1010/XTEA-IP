@@ -1,0 +1,4 @@
+Running: xsim.dir/tb_xtea_vip_behav/xsimk -simmode gui -wdb tb_xtea_vip_behav.wdb -simrunnum 0 -socket 39829
+Design successfully loaded
+Design Loading Memory Usage: 211500 KB (Peak: 213544 KB)
+Design Loading CPU Usage: 1210 ms

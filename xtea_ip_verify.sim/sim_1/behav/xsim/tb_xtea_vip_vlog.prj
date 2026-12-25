@@ -1,0 +1,23 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  --include "../../../../../../../data/rsb/busdef" --include "../../../../xtea_ip_verify.gen/sources_1/bd/verify_xtea_ip/ipshared/ec67/hdl" --include "/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/data/xilinx_vip/include" \
+"../../../../xtea_ip_verify.ip_user_files/bd/verify_xtea_ip/ipshared/d7fb/hdl/xtea_ip_slave_lite_v1_0_S00_AXI.v" \
+"../../../../xtea_ip_verify.ip_user_files/bd/verify_xtea_ip/ipshared/d7fb/hdl/xtea_ip.v" \
+
+sv xil_defaultlib  --include "../../../../../../../data/rsb/busdef" --include "../../../../xtea_ip_verify.gen/sources_1/bd/verify_xtea_ip/ipshared/ec67/hdl" --include "/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/data/xilinx_vip/include" \
+"../../../../xtea_ip_verify.ip_user_files/bd/verify_xtea_ip/ipshared/d7fb/bcaa/xtea_core.sv" \
+"../../../../xtea_ip_verify.ip_user_files/bd/verify_xtea_ip/ip/verify_xtea_ip_xtea_ip_0_0/sim/verify_xtea_ip_xtea_ip_0_0.sv" \
+"../../../../xtea_ip_verify.ip_user_files/bd/verify_xtea_ip/ip/verify_xtea_ip_axi_vip_0_0/sim/verify_xtea_ip_axi_vip_0_0_pkg.sv" \
+"../../../../xtea_ip_verify.ip_user_files/bd/verify_xtea_ip/ip/verify_xtea_ip_axi_vip_0_0/sim/verify_xtea_ip_axi_vip_0_0.sv" \
+
+verilog xil_defaultlib  --include "../../../../../../../data/rsb/busdef" --include "../../../../xtea_ip_verify.gen/sources_1/bd/verify_xtea_ip/ipshared/ec67/hdl" --include "/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/data/xilinx_vip/include" \
+"../../../../xtea_ip_verify.ip_user_files/bd/verify_xtea_ip/sim/verify_xtea_ip.v" \
+"../../../../xtea_ip_verify.gen/sources_1/bd/verify_xtea_ip/hdl/verify_xtea_ip_wrapper.v" \
+
+sv xil_defaultlib  --include "../../../../../../../data/rsb/busdef" --include "../../../../xtea_ip_verify.gen/sources_1/bd/verify_xtea_ip/ipshared/ec67/hdl" --include "/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/data/xilinx_vip/include" \
+"../../../../xtea_ip_verify.srcs/sim_1/new/tb_xtea_vip.sv" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

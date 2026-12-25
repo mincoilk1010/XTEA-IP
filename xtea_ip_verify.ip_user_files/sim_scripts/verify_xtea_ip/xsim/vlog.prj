@@ -1,0 +1,17 @@
+verilog xil_defaultlib -i "../../../../../../../data/rsb/busdef" --include "/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/data/xilinx_vip/include" --include "../../../../xtea_ip_verify.gen/sources_1/bd/verify_xtea_ip/ipshared/ec67/hdl" \
+"../../../bd/verify_xtea_ip/ipshared/d7fb/hdl/xtea_ip_slave_lite_v1_0_S00_AXI.v" \
+"../../../bd/verify_xtea_ip/ipshared/d7fb/hdl/xtea_ip.v" \
+
+sv xil_defaultlib -i "../../../../../../../data/rsb/busdef" --include "/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/data/xilinx_vip/include" --include "../../../../xtea_ip_verify.gen/sources_1/bd/verify_xtea_ip/ipshared/ec67/hdl" \
+"../../../bd/verify_xtea_ip/ipshared/d7fb/bcaa/xtea_core.sv" \
+"../../../bd/verify_xtea_ip/ip/verify_xtea_ip_xtea_ip_0_0/sim/verify_xtea_ip_xtea_ip_0_0.sv" \
+"../../../bd/verify_xtea_ip/ip/verify_xtea_ip_axi_vip_0_0/sim/verify_xtea_ip_axi_vip_0_0_pkg.sv" \
+"../../../bd/verify_xtea_ip/ip/verify_xtea_ip_axi_vip_0_0/sim/verify_xtea_ip_axi_vip_0_0.sv" \
+
+verilog xil_defaultlib -i "../../../../../../../data/rsb/busdef" --include "/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/data/xilinx_vip/include" --include "../../../../xtea_ip_verify.gen/sources_1/bd/verify_xtea_ip/ipshared/ec67/hdl" \
+"../../../bd/verify_xtea_ip/sim/verify_xtea_ip.v" \
+
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort
