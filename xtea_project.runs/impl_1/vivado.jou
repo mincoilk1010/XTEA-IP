@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:01:26 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Fri Dec 25 16:20:34 2026
+# Process ID         : 13998
+# Current directory  : /run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.runs/impl_1
+# Command line       : vivado -log main_wrapper.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source main_wrapper.tcl -notrace
+# Log file           : /run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.runs/impl_1/main_wrapper.vdi
+# Journal file       : /run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.runs/impl_1/vivado.jou
+# Running On         : minh-bui-Dell-G15-5511
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 26.04.1 LTS
+# Processor Detail   : 11th Gen Intel(R) Core(TM) i5-11260H @ 2.60GHz
+# CPU Frequency      : 1502.064 MHz
+# CPU Physical cores : 6
+# CPU Logical cores  : 12
+# Host memory        : 15944 MB
+# Swap memory        : 4294 MB
+# Total Virtual      : 20239 MB
+# Available Virtual  : 16616 MB
+#-----------------------------------------------------------
+source main_wrapper.tcl -notrace

@@ -1,0 +1,348 @@
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 28-jul-2027.
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:01:26 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Fri Dec 25 16:18:32 2026
+# Process ID         : 9007
+# Current directory  : /run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.runs/main_axi_smc_1_synth_1
+# Command line       : vivado -log main_axi_smc_1.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source main_axi_smc_1.tcl
+# Log file           : /run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.runs/main_axi_smc_1_synth_1/main_axi_smc_1.vds
+# Journal file       : /run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.runs/main_axi_smc_1_synth_1/vivado.jou
+# Running On         : minh-bui-Dell-G15-5511
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 26.04.1 LTS
+# Processor Detail   : 11th Gen Intel(R) Core(TM) i5-11260H @ 2.60GHz
+# CPU Frequency      : 4000.000 MHz
+# CPU Physical cores : 6
+# CPU Logical cores  : 12
+# Host memory        : 15944 MB
+# Swap memory        : 4294 MB
+# Total Virtual      : 20239 MB
+# Available Virtual  : 16497 MB
+#-----------------------------------------------------------
+source main_axi_smc_1.tcl -notrace
+create_project: Time (s): cpu = 00:00:14 ; elapsed = 00:00:07 . Memory (MB): peak = 1750.691 ; gain = 309.059 ; free physical = 5186 ; free virtual = 12759
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+CRITICAL WARNING: [IP_Flow 19-11780] Skipping module reference component xilinx.com:module_ref:xtea_ip:1.0 found in user repository /run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/ip_repo 
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/ip_repo'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/data/ip'.
+Command: synth_design -top main_axi_smc_1 -part xc7a35ticsg324-1L -incremental_mode off -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Vivado_Synthesis' and/or device 'xc7a35ti'
+INFO: [Common 17-349] Got license for feature 'Vivado_Synthesis' and/or device 'xc7a35ti'
+INFO: [Device 21-403] Loading part xc7a35ticsg324-1L
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 9757
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 2425.785 ; gain = 522.977 ; free physical = 173 ; free virtual = 7395
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'main_axi_smc_1' [/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.gen/sources_1/bd/main/ip/main_axi_smc_1/synth/main_axi_smc_1.v:53]
+INFO: [Synth 8-6157] synthesizing module 'bd_6ccd' [/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.gen/sources_1/bd/main/ip/main_axi_smc_1/bd_0/synth/bd_6ccd.v:10]
+INFO: [Synth 8-6157] synthesizing module 'bd_6ccd_sc_ul_0' [/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.gen/sources_1/bd/main/ip/main_axi_smc_1/bd_0/ip/ip_0/synth/bd_6ccd_sc_ul_0.sv:53]
+INFO: [Synth 8-6157] synthesizing module 'xpm_cdc_sync_rst' [/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:1059]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_cdc_sync_rst' (0#1) [/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:1059]
+INFO: [Synth 8-6155] done synthesizing module 'bd_6ccd_sc_ul_0' (0#1) [/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.gen/sources_1/bd/main/ip/main_axi_smc_1/bd_0/ip/ip_0/synth/bd_6ccd_sc_ul_0.sv:53]
+WARNING: [Synth 8-7071] port 'aresetn_out' of module 'bd_6ccd_sc_ul_0' is unconnected for instance 'sc_ul' [/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.gen/sources_1/bd/main/ip/main_axi_smc_1/bd_0/synth/bd_6ccd.v:191]
+WARNING: [Synth 8-7071] port 'pc_asserted' of module 'bd_6ccd_sc_ul_0' is unconnected for instance 'sc_ul' [/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.gen/sources_1/bd/main/ip/main_axi_smc_1/bd_0/synth/bd_6ccd.v:191]
+WARNING: [Synth 8-7071] port 'pc_status' of module 'bd_6ccd_sc_ul_0' is unconnected for instance 'sc_ul' [/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.gen/sources_1/bd/main/ip/main_axi_smc_1/bd_0/synth/bd_6ccd.v:191]
+WARNING: [Synth 8-7023] instance 'sc_ul' of module 'bd_6ccd_sc_ul_0' has 62 connections declared, but only 59 given [/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.gen/sources_1/bd/main/ip/main_axi_smc_1/bd_0/synth/bd_6ccd.v:191]
+INFO: [Synth 8-6155] done synthesizing module 'bd_6ccd' (0#1) [/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.gen/sources_1/bd/main/ip/main_axi_smc_1/bd_0/synth/bd_6ccd.v:10]
+INFO: [Synth 8-6155] done synthesizing module 'main_axi_smc_1' (0#1) [/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.gen/sources_1/bd/main/ip/main_axi_smc_1/synth/main_axi_smc_1.v:53]
+INFO: [Synth 8-7129] Port din[3071] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[3070] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[3069] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[3068] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[3067] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[3066] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[3065] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[3064] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[3063] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[3062] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[3061] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[3060] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[3059] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[3058] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[3057] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[3056] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[3055] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[3054] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[3053] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[3052] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[3051] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[3050] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[3049] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[3048] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[3047] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[3046] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[3045] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[3044] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[3043] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[3042] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[3041] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[3040] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[3039] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[3038] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[3037] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[3036] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[3035] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[3034] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[3033] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[3032] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[3031] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[3030] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[3029] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[3028] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[3027] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[3026] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[3025] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[3024] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[3023] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[3022] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[3021] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[3020] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[3019] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[3018] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[3017] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[3016] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[3015] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[3014] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[3013] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[3012] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[3011] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[3010] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[3009] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[3008] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[3007] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[3006] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[3005] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[3004] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[3003] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[3002] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[3001] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[3000] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[2999] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[2998] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[2997] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[2996] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[2995] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[2994] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[2993] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[2992] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[2991] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[2990] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[2989] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[2988] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[2987] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[2986] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[2985] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[2984] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[2983] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[2982] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[2981] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[2980] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[2979] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[2978] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[2977] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[2976] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[2975] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[2974] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[2973] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[2972] in module sc_ultralite_v1_0_1_mux_hot__parameterized0 is either unconnected or has no load
+INFO: [Common 17-14] Message 'Synth 8-7129' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 2577.652 ; gain = 674.844 ; free physical = 167 ; free virtual = 7056
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 2583.590 ; gain = 680.781 ; free physical = 167 ; free virtual = 7056
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 2583.590 ; gain = 680.781 ; free physical = 167 ; free virtual = 7056
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00.28 ; elapsed = 00:00:00.28 . Memory (MB): peak = 2583.590 ; gain = 0.000 ; free physical = 163 ; free virtual = 7055
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.gen/sources_1/bd/main/ip/main_axi_smc_1/ooc.xdc] for cell 'inst'
+Finished Parsing XDC File [/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.gen/sources_1/bd/main/ip/main_axi_smc_1/ooc.xdc] for cell 'inst'
+Parsing XDC File [/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.gen/sources_1/bd/main/ip/main_axi_smc_1/bd_0/ip/ip_0/bd_6ccd_sc_ul_0_cdc.xdc] for cell 'inst/sc_ul/inst'
+Finished Parsing XDC File [/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.gen/sources_1/bd/main/ip/main_axi_smc_1/bd_0/ip/ip_0/bd_6ccd_sc_ul_0_cdc.xdc] for cell 'inst/sc_ul/inst'
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.gen/sources_1/bd/main/ip/main_axi_smc_1/bd_0/ip/ip_0/bd_6ccd_sc_ul_0_cdc.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/main_axi_smc_1_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/main_axi_smc_1_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Parsing XDC File [/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.gen/sources_1/bd/main/ip/main_axi_smc_1/smartconnect.xdc] for cell 'inst'
+Finished Parsing XDC File [/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.gen/sources_1/bd/main/ip/main_axi_smc_1/smartconnect.xdc] for cell 'inst'
+Parsing XDC File [/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.runs/main_axi_smc_1_synth_1/dont_touch.xdc]
+Finished Parsing XDC File [/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.runs/main_axi_smc_1_synth_1/dont_touch.xdc]
+INFO: [Project 1-1714] 1 XPM XDC files have been applied to the design.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 2689.055 ; gain = 0.000 ; free physical = 186 ; free virtual = 7067
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 2689.090 ; gain = 0.000 ; free physical = 186 ; free virtual = 7067
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:15 ; elapsed = 00:00:16 . Memory (MB): peak = 2689.090 ; gain = 786.281 ; free physical = 182 ; free virtual = 7006
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a35ticsg324-1L
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:15 ; elapsed = 00:00:16 . Memory (MB): peak = 2697.059 ; gain = 794.250 ; free physical = 182 ; free virtual = 7006
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:15 ; elapsed = 00:00:16 . Memory (MB): peak = 2697.059 ; gain = 794.250 ; free physical = 182 ; free virtual = 7006
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:16 ; elapsed = 00:00:16 . Memory (MB): peak = 2697.059 ; gain = 794.250 ; free physical = 165 ; free virtual = 6942
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 90 (col length:60)
+BRAMs: 100 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:17 ; elapsed = 00:00:18 . Memory (MB): peak = 2697.059 ; gain = 794.250 ; free physical = 186 ; free virtual = 6742
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:21 ; elapsed = 00:00:22 . Memory (MB): peak = 2728.059 ; gain = 825.250 ; free physical = 1711 ; free virtual = 7299
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:21 ; elapsed = 00:00:22 . Memory (MB): peak = 2750.090 ; gain = 847.281 ; free physical = 1775 ; free virtual = 7426
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:22 ; elapsed = 00:00:22 . Memory (MB): peak = 2766.105 ; gain = 863.297 ; free physical = 1904 ; free virtual = 7557
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:25 ; elapsed = 00:00:26 . Memory (MB): peak = 2944.918 ; gain = 1042.109 ; free physical = 6217 ; free virtual = 11998
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:25 ; elapsed = 00:00:26 . Memory (MB): peak = 2944.918 ; gain = 1042.109 ; free physical = 6217 ; free virtual = 11998
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:25 ; elapsed = 00:00:26 . Memory (MB): peak = 2944.918 ; gain = 1042.109 ; free physical = 6202 ; free virtual = 11984
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:25 ; elapsed = 00:00:26 . Memory (MB): peak = 2944.918 ; gain = 1042.109 ; free physical = 6202 ; free virtual = 11984
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:25 ; elapsed = 00:00:26 . Memory (MB): peak = 2944.918 ; gain = 1042.109 ; free physical = 6194 ; free virtual = 11977
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:25 ; elapsed = 00:00:26 . Memory (MB): peak = 2944.918 ; gain = 1042.109 ; free physical = 6193 ; free virtual = 11976
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-----+------+
+|      |Cell |Count |
++------+-----+------+
+|1     |LUT1 |     1|
+|2     |LUT2 |     4|
+|3     |LUT3 |     6|
+|4     |LUT4 |    42|
+|5     |LUT5 |    10|
+|6     |LUT6 |    21|
+|7     |FDRE |    55|
++------+-----+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:25 ; elapsed = 00:00:26 . Memory (MB): peak = 2944.918 ; gain = 1042.109 ; free physical = 6193 ; free virtual = 11976
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:23 ; elapsed = 00:00:24 . Memory (MB): peak = 2944.918 ; gain = 936.609 ; free physical = 6165 ; free virtual = 11956
+Synthesis Optimization Complete : Time (s): cpu = 00:00:25 ; elapsed = 00:00:26 . Memory (MB): peak = 2944.926 ; gain = 1042.109 ; free physical = 6165 ; free virtual = 11956
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2944.926 ; gain = 0.000 ; free physical = 6129 ; free virtual = 11935
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3000.945 ; gain = 0.000 ; free physical = 7608 ; free virtual = 13481
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: d480dc64
+INFO: [Common 17-83] Releasing license: Vivado_Synthesis
+128 Infos, 4 Warnings, 1 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:32 ; elapsed = 00:00:29 . Memory (MB): peak = 3000.980 ; gain = 1250.289 ; free physical = 7454 ; free virtual = 13391
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 1852.732; main = 1852.732; forked = 193.252
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 3735.867; main = 3000.949; forked = 1038.805
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3024.957 ; gain = 0.000 ; free physical = 7398 ; free virtual = 13357
+INFO: [Common 17-1381] The checkpoint '/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.runs/main_axi_smc_1_synth_1/main_axi_smc_1.dcp' has been generated.
+INFO: [Ipptcl 7-1612] Added synthesis output to IP cache for IP main_axi_smc_1, cache-ID = ef9654de93e39386
+INFO: [Coretcl 2-1174] Renamed 8 cell refs.
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3024.957 ; gain = 0.000 ; free physical = 6854 ; free virtual = 12880
+INFO: [Common 17-1381] The checkpoint '/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.runs/main_axi_smc_1_synth_1/main_axi_smc_1.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file main_axi_smc_1_utilization_synth.rpt -pb main_axi_smc_1_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Fri Dec 25 16:19:16 2026...

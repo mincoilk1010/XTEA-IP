@@ -1,0 +1,703 @@
+
+*** Running vivado
+    with args -log main_xtea_ip_0_0.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source main_xtea_ip_0_0.tcl
+
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 28-jul-2027.
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:01:26 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Fri Dec 25 16:09:27 2026
+# Process ID         : 133259
+# Current directory  : /run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.runs/main_xtea_ip_0_0_synth_1
+# Command line       : vivado -log main_xtea_ip_0_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source main_xtea_ip_0_0.tcl
+# Log file           : /run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.runs/main_xtea_ip_0_0_synth_1/main_xtea_ip_0_0.vds
+# Journal file       : /run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.runs/main_xtea_ip_0_0_synth_1/vivado.jou
+# Running On         : minh-bui-Dell-G15-5511
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 26.04.1 LTS
+# Processor Detail   : 11th Gen Intel(R) Core(TM) i5-11260H @ 2.60GHz
+# CPU Frequency      : 3999.889 MHz
+# CPU Physical cores : 6
+# CPU Logical cores  : 12
+# Host memory        : 15944 MB
+# Swap memory        : 4294 MB
+# Total Virtual      : 20239 MB
+# Available Virtual  : 6174 MB
+#-----------------------------------------------------------
+
+****** Vivado v2026.1 (64-bit)
+  **** SW Build 6511674 on Tue Jun 16 11:01:26 MDT 2026
+  **** IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+  **** SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+  **** Start of session at: Fri Dec 25 16:09:27 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source main_xtea_ip_0_0.tcl -notrace
+create_project: Time (s): cpu = 00:00:13 ; elapsed = 00:00:08 . Memory (MB): peak = 1756.922 ; gain = 311.059 ; free physical = 180 ; free virtual = 3211
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+CRITICAL WARNING: [IP_Flow 19-11780] Skipping module reference component xilinx.com:module_ref:xtea_ip:1.0 found in user repository /run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/ip_repo 
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/ip_repo'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/data/ip'.
+Command: synth_design -top main_xtea_ip_0_0 -part xc7a35ticsg324-1L -incremental_mode off -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Vivado_Synthesis' and/or device 'xc7a35ti'
+INFO: [Common 17-349] Got license for feature 'Vivado_Synthesis' and/or device 'xc7a35ti'
+INFO: [Device 21-403] Loading part xc7a35ticsg324-1L
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 133617
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:05 ; elapsed = 00:00:11 . Memory (MB): peak = 2409.219 ; gain = 519.117 ; free physical = 401 ; free virtual = 2653
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'main_xtea_ip_0_0' [/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.gen/sources_1/bd/main/ip/main_xtea_ip_0_0/synth/main_xtea_ip_0_0.sv:53]
+INFO: [Synth 8-6157] synthesizing module 'xtea_ip' [/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.gen/sources_1/bd/main/ipshared/d7fb/hdl/xtea_ip.v:4]
+INFO: [Synth 8-6157] synthesizing module 'xtea_ip_slave_lite_v1_0_S00_AXI' [/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.gen/sources_1/bd/main/ipshared/d7fb/hdl/xtea_ip_slave_lite_v1_0_S00_AXI.v:4]
+INFO: [Synth 8-155] case statement is not full and has no default [/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.gen/sources_1/bd/main/ipshared/d7fb/hdl/xtea_ip_slave_lite_v1_0_S00_AXI.v:153]
+INFO: [Synth 8-226] default block is never used [/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.gen/sources_1/bd/main/ipshared/d7fb/hdl/xtea_ip_slave_lite_v1_0_S00_AXI.v:245]
+INFO: [Synth 8-155] case statement is not full and has no default [/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.gen/sources_1/bd/main/ipshared/d7fb/hdl/xtea_ip_slave_lite_v1_0_S00_AXI.v:394]
+INFO: [Synth 8-6157] synthesizing module 'xtea_core' [/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.gen/sources_1/bd/main/ipshared/d7fb/bcaa/xtea_core.sv:23]
+INFO: [Synth 8-226] default block is never used [/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.gen/sources_1/bd/main/ipshared/d7fb/bcaa/xtea_core.sv:245]
+INFO: [Synth 8-6155] done synthesizing module 'xtea_core' (0#1) [/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.gen/sources_1/bd/main/ipshared/d7fb/bcaa/xtea_core.sv:23]
+INFO: [Synth 8-6155] done synthesizing module 'xtea_ip_slave_lite_v1_0_S00_AXI' (0#1) [/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.gen/sources_1/bd/main/ipshared/d7fb/hdl/xtea_ip_slave_lite_v1_0_S00_AXI.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'xtea_ip' (0#1) [/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.gen/sources_1/bd/main/ipshared/d7fb/hdl/xtea_ip.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'main_xtea_ip_0_0' (0#1) [/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.gen/sources_1/bd/main/ip/main_xtea_ip_0_0/synth/main_xtea_ip_0_0.sv:53]
+WARNING: [Synth 8-7137] Register key_reg_reg in module xtea_core has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.gen/sources_1/bd/main/ipshared/d7fb/bcaa/xtea_core.sv:121]
+WARNING: [Synth 8-6014] Unused sequential element slv_reg1_reg was removed.  [/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.gen/sources_1/bd/main/ipshared/d7fb/hdl/xtea_ip_slave_lite_v1_0_S00_AXI.v:225]
+WARNING: [Synth 8-6014] Unused sequential element slv_reg9_reg was removed.  [/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.gen/sources_1/bd/main/ipshared/d7fb/hdl/xtea_ip_slave_lite_v1_0_S00_AXI.v:233]
+WARNING: [Synth 8-6014] Unused sequential element slv_reg10_reg was removed.  [/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.gen/sources_1/bd/main/ipshared/d7fb/hdl/xtea_ip_slave_lite_v1_0_S00_AXI.v:234]
+WARNING: [Synth 8-6014] Unused sequential element slv_reg11_reg was removed.  [/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.gen/sources_1/bd/main/ipshared/d7fb/hdl/xtea_ip_slave_lite_v1_0_S00_AXI.v:235]
+WARNING: [Synth 8-6014] Unused sequential element slv_reg12_reg was removed.  [/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.gen/sources_1/bd/main/ipshared/d7fb/hdl/xtea_ip_slave_lite_v1_0_S00_AXI.v:236]
+WARNING: [Synth 8-6014] Unused sequential element slv_reg13_reg was removed.  [/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.gen/sources_1/bd/main/ipshared/d7fb/hdl/xtea_ip_slave_lite_v1_0_S00_AXI.v:237]
+WARNING: [Synth 8-6014] Unused sequential element slv_reg14_reg was removed.  [/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.gen/sources_1/bd/main/ipshared/d7fb/hdl/xtea_ip_slave_lite_v1_0_S00_AXI.v:238]
+WARNING: [Synth 8-6014] Unused sequential element slv_reg15_reg was removed.  [/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.gen/sources_1/bd/main/ipshared/d7fb/hdl/xtea_ip_slave_lite_v1_0_S00_AXI.v:239]
+INFO: [Synth 8-7129] Port S_AXI_AWPROT[2] in module xtea_ip_slave_lite_v1_0_S00_AXI is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXI_AWPROT[1] in module xtea_ip_slave_lite_v1_0_S00_AXI is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXI_AWPROT[0] in module xtea_ip_slave_lite_v1_0_S00_AXI is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXI_ARPROT[2] in module xtea_ip_slave_lite_v1_0_S00_AXI is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXI_ARPROT[1] in module xtea_ip_slave_lite_v1_0_S00_AXI is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXI_ARPROT[0] in module xtea_ip_slave_lite_v1_0_S00_AXI is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:07 ; elapsed = 00:00:13 . Memory (MB): peak = 2505.156 ; gain = 615.055 ; free physical = 240 ; free virtual = 1965
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:07 ; elapsed = 00:00:13 . Memory (MB): peak = 2520.000 ; gain = 629.898 ; free physical = 212 ; free virtual = 1950
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:07 ; elapsed = 00:00:13 . Memory (MB): peak = 2520.000 ; gain = 629.898 ; free physical = 212 ; free virtual = 1950
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2520.000 ; gain = 0.000 ; free physical = 195 ; free virtual = 1944
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2634.738 ; gain = 0.000 ; free physical = 244 ; free virtual = 1844
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00.05 ; elapsed = 00:00:00.03 . Memory (MB): peak = 2634.773 ; gain = 0.000 ; free physical = 222 ; free virtual = 1844
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:13 ; elapsed = 00:00:19 . Memory (MB): peak = 2634.773 ; gain = 744.672 ; free physical = 247 ; free virtual = 1863
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a35ticsg324-1L
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:13 ; elapsed = 00:00:19 . Memory (MB): peak = 2642.742 ; gain = 752.641 ; free physical = 246 ; free virtual = 1863
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:13 ; elapsed = 00:00:19 . Memory (MB): peak = 2642.742 ; gain = 752.641 ; free physical = 246 ; free virtual = 1863
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'current_state_reg' in module 'xtea_core'
+INFO: [Synth 8-802] inferred FSM for state register 'state_write_reg' in module 'xtea_ip_slave_lite_v1_0_S00_AXI'
+INFO: [Synth 8-802] inferred FSM for state register 'state_read_reg' in module 'xtea_ip_slave_lite_v1_0_S00_AXI'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    IDLE |                             0001 |                               00
+                    INIT |                             0010 |                               01
+                 ROUNDS0 |                             0100 |                               10
+                 ROUNDS1 |                             1000 |                               11
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'current_state_reg' using encoding 'one-hot' in module 'xtea_core'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    Idle |                               00 |                               00
+                   Waddr |                               01 |                               10
+                   Wdata |                               10 |                               11
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_write_reg' using encoding 'sequential' in module 'xtea_ip_slave_lite_v1_0_S00_AXI'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    Idle |                               00 |                               00
+                   Raddr |                               01 |                               10
+                   Rdata |                               10 |                               11
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_read_reg' using encoding 'sequential' in module 'xtea_ip_slave_lite_v1_0_S00_AXI'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:13 ; elapsed = 00:00:20 . Memory (MB): peak = 2642.742 ; gain = 752.641 ; free physical = 242 ; free virtual = 1855
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   32 Bit       Adders := 4     
+	   2 Input    6 Bit       Adders := 2     
++---XORs : 
+	   2 Input     32 Bit         XORs := 4     
++---Registers : 
+	              128 Bit    Registers := 1     
+	               32 Bit    Registers := 8     
+	                6 Bit    Registers := 4     
+	                2 Bit    Registers := 1     
+	                1 Bit    Registers := 7     
++---Multipliers : 
+	               6x32  Multipliers := 1     
++---Muxes : 
+	   2 Input   32 Bit        Muxes := 13    
+	   4 Input   32 Bit        Muxes := 2     
+	  16 Input   32 Bit        Muxes := 9     
+	   2 Input    8 Bit        Muxes := 1     
+	   2 Input    6 Bit        Muxes := 1     
+	   4 Input    4 Bit        Muxes := 1     
+	   2 Input    4 Bit        Muxes := 3     
+	   3 Input    2 Bit        Muxes := 2     
+	   2 Input    2 Bit        Muxes := 5     
+	   2 Input    1 Bit        Muxes := 7     
+	   4 Input    1 Bit        Muxes := 6     
+	   3 Input    1 Bit        Muxes := 13    
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 90 (col length:60)
+BRAMs: 100 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+DSP Report: Generating DSP sum_next0, operation Mode is: (A:0x179b9)*B.
+DSP Report: operator sum_next0 is absorbed into DSP sum_next0.
+DSP Report: operator sum_next0 is absorbed into DSP sum_next0.
+DSP Report: Generating DSP sum_next0, operation Mode is: (PCIN>>17)+A*B.
+DSP Report: operator sum_next0 is absorbed into DSP sum_next0.
+DSP Report: operator sum_next0 is absorbed into DSP sum_next0.
+INFO: [Synth 8-7129] Port S_AXI_AWPROT[2] in module xtea_ip_slave_lite_v1_0_S00_AXI is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXI_AWPROT[1] in module xtea_ip_slave_lite_v1_0_S00_AXI is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXI_AWPROT[0] in module xtea_ip_slave_lite_v1_0_S00_AXI is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXI_ARPROT[2] in module xtea_ip_slave_lite_v1_0_S00_AXI is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXI_ARPROT[1] in module xtea_ip_slave_lite_v1_0_S00_AXI is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXI_ARPROT[0] in module xtea_ip_slave_lite_v1_0_S00_AXI is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:16 ; elapsed = 00:00:22 . Memory (MB): peak = 2650.742 ; gain = 760.641 ; free physical = 175 ; free virtual = 1781
+---------------------------------------------------------------------------------
+ Sort Area is  sum_next0_0 : 0 0 : 741 1897 : Used 1 time 0
+ Sort Area is  sum_next0_0 : 0 1 : 1156 1897 : Used 1 time 0
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+DSP: Preliminary Mapping Report (see note below. The ' indicates corresponding REG is set)
++------------+----------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name | DSP Mapping    | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++------------+----------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|xtea_core   | (A:0x179b9)*B  | 18     | 7      | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|xtea_core   | (PCIN>>17)+A*B | 16     | 7      | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
++------------+----------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+Note: The table above is a preliminary report that shows the DSPs inferred at the current stage of the synthesis flow. Some DSP may be reimplemented as non DSP primitives later in the synthesis flow. Multiple instantiated DSPs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:16 ; elapsed = 00:00:22 . Memory (MB): peak = 2650.742 ; gain = 760.641 ; free physical = 175 ; free virtual = 1773
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:16 ; elapsed = 00:00:22 . Memory (MB): peak = 2650.742 ; gain = 760.641 ; free physical = 203 ; free virtual = 1759
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:20 ; elapsed = 00:00:50 . Memory (MB): peak = 2765.555 ; gain = 875.453 ; free physical = 161 ; free virtual = 1531
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:20 ; elapsed = 00:00:50 . Memory (MB): peak = 2765.555 ; gain = 875.453 ; free physical = 161 ; free virtual = 1533
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:20 ; elapsed = 00:00:50 . Memory (MB): peak = 2765.555 ; gain = 875.453 ; free physical = 174 ; free virtual = 1531
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:20 ; elapsed = 00:00:50 . Memory (MB): peak = 2765.555 ; gain = 875.453 ; free physical = 175 ; free virtual = 1531
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:20 ; elapsed = 00:00:50 . Memory (MB): peak = 2765.555 ; gain = 875.453 ; free physical = 164 ; free virtual = 1521
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:20 ; elapsed = 00:00:50 . Memory (MB): peak = 2765.555 ; gain = 875.453 ; free physical = 164 ; free virtual = 1521
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+DSP Final Report (the ' indicates corresponding REG is set)
++------------+--------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name | DSP Mapping  | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++------------+--------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|xtea_core   | A*B          | 17     | 6      | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|xtea_core   | PCIN>>17+A*B | 15     | 6      | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
++------------+--------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+--------+------+
+|      |Cell    |Count |
++------+--------+------+
+|1     |CARRY4  |    56|
+|2     |DSP48E1 |     2|
+|3     |LUT1    |     7|
+|4     |LUT2    |   140|
+|5     |LUT3    |    56|
+|6     |LUT4    |    13|
+|7     |LUT5    |   174|
+|8     |LUT6    |   115|
+|9     |FDCE    |   112|
+|10    |FDPE    |     2|
+|11    |FDRE    |   370|
+|12    |FDSE    |     1|
++------+--------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:20 ; elapsed = 00:00:50 . Memory (MB): peak = 2765.555 ; gain = 875.453 ; free physical = 170 ; free virtual = 1528
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:19 ; elapsed = 00:00:49 . Memory (MB): peak = 2765.555 ; gain = 760.680 ; free physical = 168 ; free virtual = 1518
+Synthesis Optimization Complete : Time (s): cpu = 00:00:20 ; elapsed = 00:00:50 . Memory (MB): peak = 2768.523 ; gain = 875.453 ; free physical = 188 ; free virtual = 1527
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.13 . Memory (MB): peak = 2781.398 ; gain = 0.000 ; free physical = 184 ; free virtual = 1652
+INFO: [Netlist 29-17] Analyzing 58 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+
+*** Running vivado
+    with args -log main_xtea_ip_0_0.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source main_xtea_ip_0_0.tcl
+
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 28-jul-2027.
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:01:26 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Fri Dec 25 16:18:32 2026
+# Process ID         : 9002
+# Current directory  : /run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.runs/main_xtea_ip_0_0_synth_1
+# Command line       : vivado -log main_xtea_ip_0_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source main_xtea_ip_0_0.tcl
+# Log file           : /run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.runs/main_xtea_ip_0_0_synth_1/main_xtea_ip_0_0.vds
+# Journal file       : /run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.runs/main_xtea_ip_0_0_synth_1/vivado.jou
+# Running On         : minh-bui-Dell-G15-5511
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 26.04.1 LTS
+# Processor Detail   : 11th Gen Intel(R) Core(TM) i5-11260H @ 2.60GHz
+# CPU Frequency      : 4000.000 MHz
+# CPU Physical cores : 6
+# CPU Logical cores  : 12
+# Host memory        : 15944 MB
+# Swap memory        : 4294 MB
+# Total Virtual      : 20239 MB
+# Available Virtual  : 16504 MB
+#-----------------------------------------------------------
+
+****** Vivado v2026.1 (64-bit)
+  **** SW Build 6511674 on Tue Jun 16 11:01:26 MDT 2026
+  **** IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+  **** SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+  **** Start of session at: Fri Dec 25 16:18:32 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source main_xtea_ip_0_0.tcl -notrace
+create_project: Time (s): cpu = 00:00:14 ; elapsed = 00:00:07 . Memory (MB): peak = 1751.727 ; gain = 312.059 ; free physical = 5186 ; free virtual = 12759
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+CRITICAL WARNING: [IP_Flow 19-11780] Skipping module reference component xilinx.com:module_ref:xtea_ip:1.0 found in user repository /run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/ip_repo 
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/ip_repo'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/data/ip'.
+Command: synth_design -top main_xtea_ip_0_0 -part xc7a35ticsg324-1L -incremental_mode off -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Vivado_Synthesis' and/or device 'xc7a35ti'
+INFO: [Common 17-349] Got license for feature 'Vivado_Synthesis' and/or device 'xc7a35ti'
+INFO: [Device 21-403] Loading part xc7a35ticsg324-1L
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 9300
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 2401.023 ; gain = 517.148 ; free physical = 183 ; free virtual = 7792
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'main_xtea_ip_0_0' [/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.gen/sources_1/bd/main/ip/main_xtea_ip_0_0/synth/main_xtea_ip_0_0.sv:53]
+INFO: [Synth 8-6157] synthesizing module 'xtea_ip' [/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.gen/sources_1/bd/main/ipshared/d7fb/hdl/xtea_ip.v:4]
+INFO: [Synth 8-6157] synthesizing module 'xtea_ip_slave_lite_v1_0_S00_AXI' [/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.gen/sources_1/bd/main/ipshared/d7fb/hdl/xtea_ip_slave_lite_v1_0_S00_AXI.v:4]
+INFO: [Synth 8-155] case statement is not full and has no default [/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.gen/sources_1/bd/main/ipshared/d7fb/hdl/xtea_ip_slave_lite_v1_0_S00_AXI.v:153]
+INFO: [Synth 8-226] default block is never used [/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.gen/sources_1/bd/main/ipshared/d7fb/hdl/xtea_ip_slave_lite_v1_0_S00_AXI.v:245]
+INFO: [Synth 8-155] case statement is not full and has no default [/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.gen/sources_1/bd/main/ipshared/d7fb/hdl/xtea_ip_slave_lite_v1_0_S00_AXI.v:394]
+INFO: [Synth 8-6157] synthesizing module 'xtea_core' [/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.gen/sources_1/bd/main/ipshared/d7fb/bcaa/xtea_core.sv:23]
+INFO: [Synth 8-226] default block is never used [/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.gen/sources_1/bd/main/ipshared/d7fb/bcaa/xtea_core.sv:245]
+INFO: [Synth 8-6155] done synthesizing module 'xtea_core' (0#1) [/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.gen/sources_1/bd/main/ipshared/d7fb/bcaa/xtea_core.sv:23]
+INFO: [Synth 8-6155] done synthesizing module 'xtea_ip_slave_lite_v1_0_S00_AXI' (0#1) [/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.gen/sources_1/bd/main/ipshared/d7fb/hdl/xtea_ip_slave_lite_v1_0_S00_AXI.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'xtea_ip' (0#1) [/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.gen/sources_1/bd/main/ipshared/d7fb/hdl/xtea_ip.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'main_xtea_ip_0_0' (0#1) [/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.gen/sources_1/bd/main/ip/main_xtea_ip_0_0/synth/main_xtea_ip_0_0.sv:53]
+WARNING: [Synth 8-7137] Register key_reg_reg in module xtea_core has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.gen/sources_1/bd/main/ipshared/d7fb/bcaa/xtea_core.sv:121]
+WARNING: [Synth 8-6014] Unused sequential element slv_reg1_reg was removed.  [/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.gen/sources_1/bd/main/ipshared/d7fb/hdl/xtea_ip_slave_lite_v1_0_S00_AXI.v:225]
+WARNING: [Synth 8-6014] Unused sequential element slv_reg9_reg was removed.  [/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.gen/sources_1/bd/main/ipshared/d7fb/hdl/xtea_ip_slave_lite_v1_0_S00_AXI.v:233]
+WARNING: [Synth 8-6014] Unused sequential element slv_reg10_reg was removed.  [/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.gen/sources_1/bd/main/ipshared/d7fb/hdl/xtea_ip_slave_lite_v1_0_S00_AXI.v:234]
+WARNING: [Synth 8-6014] Unused sequential element slv_reg11_reg was removed.  [/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.gen/sources_1/bd/main/ipshared/d7fb/hdl/xtea_ip_slave_lite_v1_0_S00_AXI.v:235]
+WARNING: [Synth 8-6014] Unused sequential element slv_reg12_reg was removed.  [/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.gen/sources_1/bd/main/ipshared/d7fb/hdl/xtea_ip_slave_lite_v1_0_S00_AXI.v:236]
+WARNING: [Synth 8-6014] Unused sequential element slv_reg13_reg was removed.  [/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.gen/sources_1/bd/main/ipshared/d7fb/hdl/xtea_ip_slave_lite_v1_0_S00_AXI.v:237]
+WARNING: [Synth 8-6014] Unused sequential element slv_reg14_reg was removed.  [/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.gen/sources_1/bd/main/ipshared/d7fb/hdl/xtea_ip_slave_lite_v1_0_S00_AXI.v:238]
+WARNING: [Synth 8-6014] Unused sequential element slv_reg15_reg was removed.  [/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.gen/sources_1/bd/main/ipshared/d7fb/hdl/xtea_ip_slave_lite_v1_0_S00_AXI.v:239]
+INFO: [Synth 8-7129] Port S_AXI_AWPROT[2] in module xtea_ip_slave_lite_v1_0_S00_AXI is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXI_AWPROT[1] in module xtea_ip_slave_lite_v1_0_S00_AXI is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXI_AWPROT[0] in module xtea_ip_slave_lite_v1_0_S00_AXI is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXI_ARPROT[2] in module xtea_ip_slave_lite_v1_0_S00_AXI is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXI_ARPROT[1] in module xtea_ip_slave_lite_v1_0_S00_AXI is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXI_ARPROT[0] in module xtea_ip_slave_lite_v1_0_S00_AXI is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 2496.992 ; gain = 613.117 ; free physical = 170 ; free virtual = 7163
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 2514.805 ; gain = 630.930 ; free physical = 174 ; free virtual = 7149
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 2514.805 ; gain = 630.930 ; free physical = 174 ; free virtual = 7149
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 2514.805 ; gain = 0.000 ; free physical = 174 ; free virtual = 7151
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2623.574 ; gain = 0.000 ; free physical = 180 ; free virtual = 7076
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00.04 ; elapsed = 00:00:00.02 . Memory (MB): peak = 2623.609 ; gain = 0.000 ; free physical = 178 ; free virtual = 7075
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 2623.609 ; gain = 739.734 ; free physical = 184 ; free virtual = 7067
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a35ticsg324-1L
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 2631.578 ; gain = 747.703 ; free physical = 184 ; free virtual = 7067
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 2631.578 ; gain = 747.703 ; free physical = 184 ; free virtual = 7067
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'current_state_reg' in module 'xtea_core'
+INFO: [Synth 8-802] inferred FSM for state register 'state_write_reg' in module 'xtea_ip_slave_lite_v1_0_S00_AXI'
+INFO: [Synth 8-802] inferred FSM for state register 'state_read_reg' in module 'xtea_ip_slave_lite_v1_0_S00_AXI'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    IDLE |                             0001 |                               00
+                    INIT |                             0010 |                               01
+                 ROUNDS0 |                             0100 |                               10
+                 ROUNDS1 |                             1000 |                               11
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'current_state_reg' using encoding 'one-hot' in module 'xtea_core'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    Idle |                               00 |                               00
+                   Waddr |                               01 |                               10
+                   Wdata |                               10 |                               11
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_write_reg' using encoding 'sequential' in module 'xtea_ip_slave_lite_v1_0_S00_AXI'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    Idle |                               00 |                               00
+                   Raddr |                               01 |                               10
+                   Rdata |                               10 |                               11
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_read_reg' using encoding 'sequential' in module 'xtea_ip_slave_lite_v1_0_S00_AXI'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:13 ; elapsed = 00:00:13 . Memory (MB): peak = 2631.578 ; gain = 747.703 ; free physical = 180 ; free virtual = 7064
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   32 Bit       Adders := 4     
+	   2 Input    6 Bit       Adders := 2     
++---XORs : 
+	   2 Input     32 Bit         XORs := 4     
++---Registers : 
+	              128 Bit    Registers := 1     
+	               32 Bit    Registers := 8     
+	                6 Bit    Registers := 4     
+	                2 Bit    Registers := 1     
+	                1 Bit    Registers := 7     
++---Multipliers : 
+	               6x32  Multipliers := 1     
++---Muxes : 
+	   2 Input   32 Bit        Muxes := 13    
+	   4 Input   32 Bit        Muxes := 2     
+	  16 Input   32 Bit        Muxes := 9     
+	   2 Input    8 Bit        Muxes := 1     
+	   2 Input    6 Bit        Muxes := 1     
+	   4 Input    4 Bit        Muxes := 1     
+	   2 Input    4 Bit        Muxes := 3     
+	   3 Input    2 Bit        Muxes := 2     
+	   2 Input    2 Bit        Muxes := 5     
+	   2 Input    1 Bit        Muxes := 7     
+	   4 Input    1 Bit        Muxes := 6     
+	   3 Input    1 Bit        Muxes := 13    
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 90 (col length:60)
+BRAMs: 100 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+DSP Report: Generating DSP sum_next0, operation Mode is: (A:0x179b9)*B.
+DSP Report: operator sum_next0 is absorbed into DSP sum_next0.
+DSP Report: operator sum_next0 is absorbed into DSP sum_next0.
+DSP Report: Generating DSP sum_next0, operation Mode is: (PCIN>>17)+A*B.
+DSP Report: operator sum_next0 is absorbed into DSP sum_next0.
+DSP Report: operator sum_next0 is absorbed into DSP sum_next0.
+INFO: [Synth 8-7129] Port S_AXI_AWPROT[2] in module xtea_ip_slave_lite_v1_0_S00_AXI is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXI_AWPROT[1] in module xtea_ip_slave_lite_v1_0_S00_AXI is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXI_AWPROT[0] in module xtea_ip_slave_lite_v1_0_S00_AXI is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXI_ARPROT[2] in module xtea_ip_slave_lite_v1_0_S00_AXI is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXI_ARPROT[1] in module xtea_ip_slave_lite_v1_0_S00_AXI is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXI_ARPROT[0] in module xtea_ip_slave_lite_v1_0_S00_AXI is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:15 ; elapsed = 00:00:16 . Memory (MB): peak = 2639.578 ; gain = 755.703 ; free physical = 167 ; free virtual = 7018
+---------------------------------------------------------------------------------
+ Sort Area is  sum_next0_0 : 0 0 : 741 1897 : Used 1 time 0
+ Sort Area is  sum_next0_0 : 0 1 : 1156 1897 : Used 1 time 0
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+DSP: Preliminary Mapping Report (see note below. The ' indicates corresponding REG is set)
++------------+----------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name | DSP Mapping    | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++------------+----------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|xtea_core   | (A:0x179b9)*B  | 18     | 7      | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|xtea_core   | (PCIN>>17)+A*B | 16     | 7      | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
++------------+----------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+Note: The table above is a preliminary report that shows the DSPs inferred at the current stage of the synthesis flow. Some DSP may be reimplemented as non DSP primitives later in the synthesis flow. Multiple instantiated DSPs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:15 ; elapsed = 00:00:16 . Memory (MB): peak = 2639.578 ; gain = 755.703 ; free physical = 166 ; free virtual = 7017
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:16 ; elapsed = 00:00:16 . Memory (MB): peak = 2639.578 ; gain = 755.703 ; free physical = 182 ; free virtual = 7014
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:19 ; elapsed = 00:00:19 . Memory (MB): peak = 2757.359 ; gain = 873.484 ; free physical = 212 ; free virtual = 6368
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:19 ; elapsed = 00:00:19 . Memory (MB): peak = 2757.359 ; gain = 873.484 ; free physical = 212 ; free virtual = 6368
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:19 ; elapsed = 00:00:19 . Memory (MB): peak = 2757.359 ; gain = 873.484 ; free physical = 212 ; free virtual = 6368
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:19 ; elapsed = 00:00:19 . Memory (MB): peak = 2757.359 ; gain = 873.484 ; free physical = 204 ; free virtual = 6361
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:19 ; elapsed = 00:00:19 . Memory (MB): peak = 2757.359 ; gain = 873.484 ; free physical = 204 ; free virtual = 6361
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:19 ; elapsed = 00:00:19 . Memory (MB): peak = 2757.359 ; gain = 873.484 ; free physical = 203 ; free virtual = 6360
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+DSP Final Report (the ' indicates corresponding REG is set)
++------------+--------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name | DSP Mapping  | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++------------+--------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|xtea_core   | A*B          | 17     | 6      | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|xtea_core   | PCIN>>17+A*B | 15     | 6      | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
++------------+--------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+--------+------+
+|      |Cell    |Count |
++------+--------+------+
+|1     |CARRY4  |    56|
+|2     |DSP48E1 |     2|
+|3     |LUT1    |     7|
+|4     |LUT2    |   140|
+|5     |LUT3    |    56|
+|6     |LUT4    |    13|
+|7     |LUT5    |   174|
+|8     |LUT6    |   115|
+|9     |FDCE    |   112|
+|10    |FDPE    |     2|
+|11    |FDRE    |   370|
+|12    |FDSE    |     1|
++------+--------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:19 ; elapsed = 00:00:19 . Memory (MB): peak = 2757.359 ; gain = 873.484 ; free physical = 203 ; free virtual = 6360
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:18 ; elapsed = 00:00:18 . Memory (MB): peak = 2757.359 ; gain = 764.680 ; free physical = 195 ; free virtual = 6352
+Synthesis Optimization Complete : Time (s): cpu = 00:00:19 ; elapsed = 00:00:19 . Memory (MB): peak = 2760.328 ; gain = 873.484 ; free physical = 195 ; free virtual = 6352
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2773.203 ; gain = 0.000 ; free physical = 256 ; free virtual = 6328
+INFO: [Netlist 29-17] Analyzing 58 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2914.918 ; gain = 0.000 ; free physical = 189 ; free virtual = 6152
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: cc3edd48
+INFO: [Common 17-83] Releasing license: Vivado_Synthesis
+49 Infos, 9 Warnings, 1 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:25 ; elapsed = 00:00:22 . Memory (MB): peak = 2917.887 ; gain = 1166.160 ; free physical = 156 ; free virtual = 6112
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 1670.661; main = 1670.661; forked = 188.398
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 3662.383; main = 2917.891; forked = 1038.805
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2941.898 ; gain = 0.000 ; free physical = 256 ; free virtual = 6114
+INFO: [Common 17-1381] The checkpoint '/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.runs/main_xtea_ip_0_0_synth_1/main_xtea_ip_0_0.dcp' has been generated.
+INFO: [Ipptcl 7-1612] Added synthesis output to IP cache for IP main_xtea_ip_0_0, cache-ID = a107e88780e7b44d
+INFO: [Coretcl 2-1174] Renamed 3 cell refs.
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2941.898 ; gain = 0.000 ; free physical = 238 ; free virtual = 6036
+INFO: [Common 17-1381] The checkpoint '/run/media/minh-bui/01DB2BA54248FF40/vivado/2026.1/Vivado/bin/xtea_project/xtea_project.runs/main_xtea_ip_0_0_synth_1/main_xtea_ip_0_0.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file main_xtea_ip_0_0_utilization_synth.rpt -pb main_xtea_ip_0_0_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Fri Dec 25 16:19:05 2026...
