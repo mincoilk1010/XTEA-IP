@@ -67,8 +67,3 @@ Thiết kế khối sở hữu trí tuệ (IP Core) thực hiện thuật toán 
 | **Công suất On-Chip** | — | `0,199 W` ($T_J = 26{,}0^\circ\text{C}$) |
 
 ---
-
-## Tác giả
-
-* **Bùi Quang Minh** (`DT070232`) — Khoa Điện tử Vi mạch, Học viện Kỹ thuật Mật mã.
-* Môn học: **Thiết kế hệ thống nhúng** — GVHD: **ThS. Nguyễn Thanh Ngọc**.
