@@ -6,7 +6,6 @@ Thiết kế khối sở hữu trí tuệ (IP Core) thực hiện thuật toán 
 
 ## Preview sản phẩm (Demo thực tế trên Arty A7-35T)
 
-
 [![Demo XTEA IP trên Arty A7-35T](https://img.youtube.com/vi/1ejbGN8NiH4/hqdefault.jpg)](https://youtube.com/shorts/1ejbGN8NiH4?si=X8ZAAYj2xZ7ezjLU)
 
 *(Link trực tiếp: https://youtube.com/shorts/1ejbGN8NiH4)*
@@ -17,9 +16,11 @@ Thiết kế khối sở hữu trí tuệ (IP Core) thực hiện thuật toán 
 
 | Nhánh | Nội dung |
 | :--- | :--- |
-| **`ip_core`** | Lõi phần cứng tuần tự `xtea_core.sv`, testbench tự kiểm tra `tb_xtea_core.sv`, Golden Model C (`xtea.c`) và tập 1.006 vector kiểm thử (`xtea_vectors.txt`). |
+| **`ip_core`** | Lõi phần cứng tuần tự `xtea_core.sv`, testbench tự kiểm tra `tb_xtea_core.sv`, Golden Model C (`xtea.c`), tập 1.006 vector kiểm thử (`xtea_vectors.txt`) và **file báo cáo cuối môn** trong thư mục `docs/`. |
 | **`ip_verify`** | Dự án Vivado kiểm chứng mức IP AXI4-Lite (`xtea_ip`) sử dụng **Xilinx AXI Verification IP** (`tb_xtea_vip.sv`). |
 | **`main`** | Sản phẩm hoàn chỉnh tích hợp **MicroBlaze v11.0 + 128 KB BRAM + AXI SmartConnect + AXI UART Lite + `xtea_ip`** trên Arty A7-35T cùng firmware Vitis (`main.c`). |
+
+> **Báo cáo chi tiết:** Xem trong thư mục `docs/` tại nhánh **`ip_core`**.
 
 ---
 
@@ -65,5 +66,3 @@ Thiết kế khối sở hữu trí tuệ (IP Core) thực hiện thuật toán 
 | **DSP48E1** | 2 (2,22%) | 2 (2,22%) |
 | **Timing @ 100 MHz** | — | WNS = `+1,335 ns` ($F_{\max} \approx 115{,}4$ MHz), WHS = `+0,031 ns` |
 | **Công suất On-Chip** | — | `0,199 W` ($T_J = 26{,}0^\circ\text{C}$) |
-
----
