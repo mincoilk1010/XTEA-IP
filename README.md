@@ -6,7 +6,6 @@ Thiết kế khối sở hữu trí tuệ (IP Core) thực hiện thuật toán 
 
 ## Preview sản phẩm (Demo thực tế trên Arty A7-35T)
 
-> Bấm vào ảnh bên dưới để xem video demo chạy kiểm chứng 1.006 vector mã hóa/giải mã trên kit Arty A7-35T qua Vitis UART:
 
 [![Demo XTEA IP trên Arty A7-35T](https://img.youtube.com/vi/1ejbGN8NiH4/hqdefault.jpg)](https://youtube.com/shorts/1ejbGN8NiH4?si=X8ZAAYj2xZ7ezjLU)
 
