@@ -31,8 +31,7 @@ module xtea_core (
     input wire [63:0]  i_block, //64 bits block input
     output wire [63:0] o_result
 );
-    localparam DELTA        = 32'h9e3779b9;
-    localparam NUM_ROUNDS   = 32;
+    localparam DELTA = 32'h9e3779b9;
 
     typedef enum logic [1:0] {
         IDLE,
@@ -58,12 +57,10 @@ module xtea_core (
     logic [31 : 0] sum_next;
     logic         sum_we;
 
-    //????
     logic         ready_current;
     logic         ready_next;
     logic         ready_we;
 
-    //????
     logic [5 : 0]  round_ctr_current;
     logic [5 : 0]  round_ctr_next;
     logic         round_ctr_rst; //reset loop
@@ -82,6 +79,7 @@ module xtea_core (
     logic mode_reg;
     logic [5:0] round_reg;
 
+    logic [127:0] key_reg;
     logic [31:0] keyw [0:3];
 
     always @ (posedge clk or negedge arstn)
@@ -92,7 +90,7 @@ module xtea_core (
           v0_current        <= 32'h0;
           v1_current        <= 32'h0;
           sum_current       <= 32'h0;
-          round_ctr_current <= NUM_ROUNDS;
+          round_ctr_current <= 6'd0;
           current_state <= IDLE;
           mode_reg <= 1'b0;
           round_reg <= 6'd0;
@@ -120,6 +118,7 @@ module xtea_core (
           if(current_state == IDLE && i_next) begin
             mode_reg <= i_mode;
             round_reg <= i_rounds;
+            key_reg <= i_key;
           end
         end
     end // reg_update
@@ -127,34 +126,34 @@ module xtea_core (
 
   //main caculations
   always_comb begin : xtea_core_dp
-
+      // v0 = y, v1 = z
       //for F(z)
-      logic [31 : 0] v0_0; // = v0_0_0 ^ v_0_0_1 (v0 = y)
+      logic [31:0] v0_0; // = v0_0_0 ^ v_0_0_1 
       logic [31:0] v0_0_0; // v1 << 4
       logic [31:0] v0_0_1; // v1 >> 5
 
-      logic [31:0] v0_1; // v0_1 = (sum_reg + k[(sum >> 11) & 3])
-      logic [31:0] v0_delta;  //v0_delta = v0_0 + v0_1;
+      logic [31:0] v0_1; // v0_1 = (sum_reg + k[sum & 3])
+      logic [31:0] v0_delta; //v0_delta = v0_0 ^ v0_1;
 
       //for F(y)
-      logic [31:0] v1_0; //= v1_0_0 ^ v_1_0_1 (v1 = z)
+      logic [31:0] v1_0; // = v1_0_0 ^ v_1_0_1 
       logic [31:0] v1_0_0; // v0 << 4
       logic [31:0] v1_0_1; // v0 >> 5
 
-      logic [31:0] v1_1; //v1_1 = (sum_reg + k[(sum >> 11) & 3])
+      logic [31:0] v1_1; // v1_1 = (sum_reg + k[(sum >> 11) & 3])
       logic [31:0] v1_delta; //v1_delta = v_1_0_0 ^ v1_0_1
 
-      v0_next  = 32'h0;
-      v0_we   = 1'h0;
-      v1_next  = 32'h0;
-      v1_we   = 1'h0;
+      v0_next = 32'h0;
+      v0_we = 1'h0;
+      v1_next = 32'h0;
+      v1_we = 1'h0;
       sum_next = 32'h0;
-      sum_we  = 1'h0;
+      sum_we = 1'h0;
 
-      keyw[0] = i_key[127 : 96];
-      keyw[1] = i_key[95 : 64];
-      keyw[2] = i_key[63 : 32];
-      keyw[3] = i_key[31 : 0];
+      keyw[0] = key_reg[127 : 96];
+      keyw[1] = key_reg[95 : 64];
+      keyw[2] = key_reg[63 : 32];
+      keyw[3] = key_reg[31 : 0];
 
       if (init_state)
         begin
@@ -164,9 +163,9 @@ module xtea_core (
           v1_we   = 1'h1;
           sum_we  = 1'h1;
           if (mode_reg)
-            sum_next = 32'h0;
+            sum_next = 32'h0; //encode
           else
-            sum_next = DELTA * round_reg;
+            sum_next = DELTA * round_reg; //decode
             //sum_new = DELTA * {(rounds == 6'h0), rounds};
         end
 
@@ -179,7 +178,7 @@ module xtea_core (
 
       if(update_v0)
         begin
-          v0_we = 1'h1;
+          v0_we = 1'b1;
           if (mode_reg)
             v0_next = v0_current + v0_delta;
           else
@@ -265,13 +264,13 @@ module xtea_core (
 
         ROUNDS0:
           begin
-            update_sum         = 1'h1;
+            update_sum = 1'h1;
 
             if (mode_reg)
-              update_v0        = 1'h1;
+              update_v0 = 1'h1;
             else
-              update_v1        = 1'h1;
-
+              update_v1 = 1'h1;
+ 
             next_state = ROUNDS1;
             state_we  = 1'b1;
           end
@@ -285,8 +284,8 @@ module xtea_core (
 
             if (round_ctr_current == (round_reg - 6'h1))
               begin
-                ready_next     = 1'h1;
-                ready_we      = 1'h1;
+                ready_next = 1'h1;
+                ready_we = 1'h1;
                 next_state = IDLE;
                 state_we  = 1'b1;
               end
