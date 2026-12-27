@@ -1,4 +1,4 @@
-# XTEA-64 Hardware IP Core (`xtea_ip`) & MicroBlaze SoC trên FPGA Arty A7-35T
+# XTEA-64 Hardware IP Core & MicroBlaze SoC trên FPGA Arty A7-35T
 
 Thiết kế khối sở hữu trí tuệ (IP Core) thực hiện thuật toán mã khối đối xứng **XTEA 64-bit, khóa 128-bit, 32 vòng tuần tự** (hỗ trợ cả mã hóa & giải mã) theo chuẩn giao tiếp **AXI4-Lite Slave**, tích hợp cùng bộ xử lý mềm **MicroBlaze** và **AXI UART Lite** trên kit FPGA **Digilent Arty A7-35T**.
 
