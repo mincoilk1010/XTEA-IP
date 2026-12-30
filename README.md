@@ -50,7 +50,7 @@ Thiết kế khối sở hữu trí tuệ (IP Core) thực hiện thuật toán 
 
 ---
 
-## Kết quả kiểm chứng & Tài nguyên FPGA (`xc7a35ticsg324-1L`)
+## Kết quả kiểm chứng & Tài nguyên FPGA
 
 ### Kiểm chứng (1.006 vector = 6 corner cases + 1.000 vector ngẫu nhiên)
 * **Nhánh `ip_core` (`tb_xtea_core.sv`):** `1006/1006` Encrypt PASS, `1006/1006` Decrypt PASS, độ trễ `65 clock`.
