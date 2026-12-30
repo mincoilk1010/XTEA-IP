@@ -1,0 +1,47 @@
+[*]
+[*] GTKWave Analyzer v3.3.126 (w)1999-2026 BSI
+[*] Wed Dec 30 07:31:28 2026
+[*]
+[dumpfile] "/home/minh-bui/Desktop/XTEA_ip/xtea_tb.vcd"
+[dumpfile_mtime] "Wed Dec 30 06:52:41 2026"
+[dumpfile_size] 70074385
+[savefile] "/home/minh-bui/Desktop/XTEA_ip/xtea_core_wave.gtkw"
+[timestart] 0
+[size] 1920 992
+[pos] -144 -144
+*-18.900000 83100 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] tb_xtea_core.
+[treeopen] tb_xtea_core.dut.
+[sst_width] 273
+[signals_width] 415
+[sst_expanded] 1
+[sst_vpaned_height] 291
+@28
+tb_xtea_core.clk
+tb_xtea_core.arstn
+tb_xtea_core.i_next
+tb_xtea_core.i_mode
+@22
+tb_xtea_core.i_rounds[5:0]
+tb_xtea_core.i_key[127:0]
+tb_xtea_core.i_block[63:0]
+@29
+tb_xtea_core.o_ready
+@28
+tb_xtea_core.dut.current_state[1:0]
+tb_xtea_core.started_ok
+@22
+tb_xtea_core.o_result[63:0]
+tb_xtea_core.pt[63:0]
+tb_xtea_core.ct_exp[63:0]
+tb_xtea_core.result[63:0]
+@420
+tb_xtea_core.enc_fail
+tb_xtea_core.enc_pass
+tb_xtea_core.dec_fail
+tb_xtea_core.dec_pass
+tb_xtea_core.cycles
+@28
+tb_xtea_core.timed_out
+[pattern_trace] 1
+[pattern_trace] 0
