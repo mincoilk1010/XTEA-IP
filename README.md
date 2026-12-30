@@ -17,6 +17,7 @@ Thiết kế khối sở hữu trí tuệ (IP Core) thực hiện thuật toán 
 | Nhánh | Nội dung |
 | :--- | :--- |
 | **`ip_core`** | Lõi phần cứng tuần tự `xtea_core.sv`, testbench tự kiểm tra `tb_xtea_core.sv`, Golden Model C (`xtea.c`), tập 1.006 vector kiểm thử (`xtea_vectors.txt`) và **file báo cáo cuối môn** trong thư mục `docs/`. |
+| **`xtea_ip`** | Mã nguồn đóng gói Custom IP chuẩn **AXI4-Lite Slave** cho Vivado (`hdl/xtea_ip.v`, `hdl/xtea_ip_slave_lite_v1_0_S00_AXI.v`), tệp mô tả IP-XACT (`component.xml`, `xgui/`, `bd/`) và driver C cho Vitis (`drivers/xtea_ip_v1_0/`). |
 | **`ip_verify`** | Dự án Vivado kiểm chứng mức IP AXI4-Lite (`xtea_ip`) sử dụng **Xilinx AXI Verification IP** (`tb_xtea_vip.sv`). |
 | **`main`** | Sản phẩm hoàn chỉnh tích hợp **MicroBlaze v11.0 + 128 KB BRAM + AXI SmartConnect + AXI UART Lite + `xtea_ip`** trên Arty A7-35T cùng firmware Vitis (`main.c`). |
 
